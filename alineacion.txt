@@ -1,0 +1,17 @@
+ALINEACIÓN TITULAR
+1. David - Portero
+2. Sergio - Defensa
+3. Carlos - Defensa
+4. Pablo - Defensa
+5. Mario - Defensa
+6. Daniel - Centrocampista
+7. Javier - Centrocampista
+8. Andrés - Centrocampista
+9. Miguel - Delantero
+10. Alejandro - Delantero
+11. Luis - Delantero
+
+SUPLENTES
+12. Roberto - Portero
+13. Fernando - Defensa
+14. Antonio - Delantero
