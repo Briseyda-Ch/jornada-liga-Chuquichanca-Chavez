@@ -1,1 +1,1 @@
-# Partido: Equipo de Briseyda 3 - 0 Rivales
+# Partido: Equipo de Briseyda 3 - 0 Rivale
